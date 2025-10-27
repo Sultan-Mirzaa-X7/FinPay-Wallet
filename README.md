@@ -4,6 +4,8 @@ FinPay Wallet is a modern digital wallet designed for seamless, secure, and fast
 
 With an intuitive interface, robust payment features, and top-grade security, FinPay Wallet empowers users to take control of their finances—anytime, anywhere.
 
+Simply unzip that File And Run in Local Host.
+
 🌟 Features
 
 Simple and secure money transfers to anyone, globally
